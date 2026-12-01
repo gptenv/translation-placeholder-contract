@@ -1,0 +1,27 @@
+{
+  "request": {
+    "messages": [
+      {
+        "key": "cart",
+        "source": "{name}: {count} items",
+        "translation": "{count} articles pour {name}"
+      },
+      {
+        "key": "error",
+        "source": "{id} is invalid",
+        "translation": "Erreur {id} ({id})"
+      }
+    ]
+  },
+  "result": {
+    "matches": false,
+    "issues": [
+      {
+        "key": "error",
+        "token": "id",
+        "expected": 1,
+        "actual": 2
+      }
+    ]
+  }
+}
